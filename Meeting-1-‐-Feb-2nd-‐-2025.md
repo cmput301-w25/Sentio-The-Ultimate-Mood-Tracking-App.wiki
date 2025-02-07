@@ -1,0 +1,10 @@
+Attendees: Pragya Das, Raiyana Rahman, Aari Vinayagasothy, Ashbani Kaur, Walton Colaco, Dhruv Bhatt.
+Time: 6-6:30
+Discussed project part 2: 
+1. Create sub issues of the User Stories and denote its risk level. 
+2. Use GitHub's Project Milestone flag for issues to be completed by the Halfway Checkpoint (Project Part 3).
+3. UI Mockups and Storyboard Sequences: Main UI with comments to describe important elements and transition between different states of UI due to user control/inputs. 
+Assigned distribution of roles between Figma/UI and CRC cards
+CRC: Raiyana, Aari, Dhruv
+UI: Walton, Pragya, Ashbani
+Each member allotted a minimum of 2 issues in project board 
