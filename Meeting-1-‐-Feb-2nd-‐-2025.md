@@ -1,5 +1,5 @@
 ## Attendence
-Time: 6-6:30
+
 * [x] Pragya Das
 * [x] Raiyana Rahman
 * [x] Ashbani Kaur
