@@ -13,9 +13,9 @@ Further discussed project part 2 in the lab:
 2. Answered scrum questions.
 
 ## Project Part 2 Roles
-CRC: Aari, Dhruv
-BackLog: Everything
-UI: Walton, Pragya, Ashbani, Raiyana
+* CRC: Aari, Dhruv
+* BackLog: Everyone
+* UI: Walton, Pragya, Ashbani, Raiyana
 
 
 ## Scrum Answers
