@@ -2,7 +2,7 @@
 A collection of records detailing any team meeting of 3 or more team members.
 
 
-## 01/30/2025 ##
+## Meeting 1-January 30th-2025 ##
 
 Time: 5-8pm <br>
 Attendees: Pragya Das, Raiyana Rahman, Aari Vinayagasothy, Ashbani Kaur, Walton Colaco, Dhruv Bhatt.
