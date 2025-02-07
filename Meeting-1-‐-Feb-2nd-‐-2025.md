@@ -7,8 +7,8 @@ Time: 6-6:30
 * [x] Aari Vinayagasothy
 * [x] Dhruv Bhatt
 
-
-Discussed project part 2: 
+## Planned Work
+Complete more of the requirements of Project Part 2
 1. Create sub issues of the User Stories and denote its risk level. 
 2. Use GitHub's Project Milestone flag for issues to be completed by the Halfway Checkpoint (Project Part 3).
 3. UI Mockups and Storyboard Sequences: Main UI with comments to describe important elements and transition between different states of UI due to user control/inputs. 
