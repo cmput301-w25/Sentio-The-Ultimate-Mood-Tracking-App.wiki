@@ -1,5 +1,13 @@
-Attendees: Pragya Das, Raiyana Rahman, Aari Vinayagasothy, Ashbani Kaur, Walton Colaco, Dhruv Bhatt.
+## Attendence
 Time: 6-6:30
+* [x] Pragya Das
+* [x] Raiyana Rahman
+* [x] Ashbani Kaur
+* [x] Walton Colaco
+* [x] Aari Vinayagasothy
+* [x] Dhruv Bhatt
+
+
 Discussed project part 2: 
 1. Create sub issues of the User Stories and denote its risk level. 
 2. Use GitHub's Project Milestone flag for issues to be completed by the Halfway Checkpoint (Project Part 3).
