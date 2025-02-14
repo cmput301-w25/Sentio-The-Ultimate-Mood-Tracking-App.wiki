@@ -13,5 +13,5 @@ https://www.figma.com/design/PeSGjmo8NplNXtqlefxlHq/301-project-storyboard-and-m
 
 # Map View of Mood Events 
 
-# Sending and Accepting Mood Event Follow Request from users
+# Sending/Accepting Mood Event Follow Request
 
