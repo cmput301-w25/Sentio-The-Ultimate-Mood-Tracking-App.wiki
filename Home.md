@@ -1,6 +1,6 @@
 Welcome to the project-ctrlaltelite wiki!
 * [User Interface Mockup and Storyboard](https://github.com/cmput301-w25/project-ctrlaltelite/wiki/User-Interface-Mockup-and-Storyboard)
-* [CRC Cards](https://github.com/cmput301-w25/project-ctrlaltelite/wiki/CRC-Cards)
+* [CRC Cards (Part 2)](https://github.com/cmput301-w25/project-ctrlaltelite/wiki/CRC-Cards)
 
 Progress management:
 * [Meeting Minutes](https://github.com/cmput301-w25/project-ctrlaltelite/wiki/Meeting-Minutes)
