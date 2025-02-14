@@ -1,1 +1,1 @@
-![Proj CRC cards](https://github.com/user-attachments/assets/e75974e9-ff4c-4e94-8c62-cdb0a865550d)
+![Proj CRC cards](https://github.com/user-attachments/assets/93eecb86-04e3-4c41-a646-435e9503856c)
