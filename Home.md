@@ -1,4 +1,5 @@
 Welcome to the project-ctrlaltelite wiki!
+* [User Interface Mockup and Storyboard](https://github.com/cmput301-w25/project-ctrlaltelite/wiki/User-Interface-Mockup-and-Storyboard)
 
 Progress management:
 * [Meeting Minutes](https://github.com/cmput301-w25/project-ctrlaltelite/wiki/Meeting-Minutes)
