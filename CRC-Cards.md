@@ -1,1 +1,1 @@
-![Proj CRC cards](https://github.com/user-attachments/assets/93eecb86-04e3-4c41-a646-435e9503856c)
+[CRC](https://lucid.app/lucidchart/844ff8de-8c33-4138-930c-f078ae82ae44/edit?invitationId=inv_318b1c44-6458-461f-81e4-1e4986e78537&page=FPBxfOCxP.WH#)![Proj CRC cards](https://github.com/user-attachments/assets/93eecb86-04e3-4c41-a646-435e9503856c)
