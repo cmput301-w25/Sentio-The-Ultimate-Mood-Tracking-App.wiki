@@ -2,8 +2,8 @@
 
 # Storyboard
 Shows all transitions to screens and specifies actions for each transition.
-Blue - User stories covered in screen
-Purple - Actions to transition from one screen to another
+* Blue - User stories covered in screen
+* Purple - Actions to transition from one screen to another
 <img width="720" alt="storyboard" src="https://github.com/user-attachments/assets/1b1eafad-bd6c-4b34-b245-4294f63907ba" />
 
 
