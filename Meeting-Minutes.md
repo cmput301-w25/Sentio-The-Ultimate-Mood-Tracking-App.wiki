@@ -145,8 +145,8 @@ Pragya Das
 * What’s stopping me from doing my work: N/A
 
 Aari Vinayagasothy
-* What I did this week: 
-* What I will do next week: Start working on the 
+* What I did this week: Implement the functionality to delete mood events
+* What I will do next week: Start working on the adding a textual reason to a mood event, and create the fragment to delete mood events
 * What’s stopping me from doing my work: N/A
 
 Dhruv Bhatt
