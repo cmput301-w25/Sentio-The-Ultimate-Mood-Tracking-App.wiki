@@ -119,3 +119,50 @@ Ashbani Kaur
 * What I will do next week: Start working on the user stories for part 3.
 * What’s stopping me from doing my work: N/A
 
+# Meeting 4 ‐ Feb 27th ‐ 2025
+
+## Attendence
+Time: 6-7pm
+* [x] Pragya Das
+* [x] Raiyana Rahman
+* [x] Ashbani Kaur
+* [x] Walton Colaco
+* [x] Aari Vinayagasothy
+* [x] Dhruv Bhatt
+
+## Agenda
+1. Worked on implementing the user stories for the first half of the project
+
+## Scrum answers
+Raiyana Rahman
+* What I did this week: Working on the Splashscreen and established firebase database connection
+* What I will do next week: Start working on US 04.01.01 and US 02.04.01
+* What’s stopping me from doing my work: US 02.04.01 depend on Walton's and Dhruv's part
+
+Pragya Das
+* What I did this week: Desgigned the navigation panel for the app
+* What I will do next week: 
+* What’s stopping me from doing my work: N/A
+
+Aari Vinayagasothy
+* What I did this week: 
+* What I will do next week: Start working on the 
+* What’s stopping me from doing my work: N/A
+
+Dhruv Bhatt
+* What I did this week: 
+* What I will do next week: Start working on the 
+* What’s stopping me from doing my work: N/A
+
+Walton Colaco
+* What I did this week: Created UI screens for the map view, and its different filters, and worked on the backlog.
+* What I will do next week: Start working on the user stories for part 3.
+* What’s stopping me from doing my work: N/A
+
+Ashbani Kaur
+* What I did this week: Created UI screens for mood following list, logout screen, filters for the mood following list, and worked on the backlog.
+* What I will do next week: Start working on the user stories for part 3.
+* What’s stopping me from doing my work: N/A
+
+
+
