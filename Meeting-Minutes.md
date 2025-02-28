@@ -150,8 +150,8 @@ Aari Vinayagasothy
 * What’s stopping me from doing my work: N/A
 
 Dhruv Bhatt
-* What I did this week: 
-* What I will do next week: Start working on the 
+* What I did this week: Implemented UI and functionality for Login and SignUp page
+* What I will do next week: Start Working on Offline Synchronization of the app
 * What’s stopping me from doing my work: N/A
 
 Walton Colaco
