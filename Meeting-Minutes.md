@@ -140,9 +140,9 @@ Raiyana Rahman
 * What’s stopping me from doing my work: US 02.04.01 depend on Walton's and Dhruv's part
 
 Pragya Das
-* What I did this week: Desgigned the navigation panel for the app
-* What I will do next week: Start working on US  01.04 - View, US  01.05 - Edit 
-* What’s stopping me from doing my work: N/A
+* What I did this week: Designed the bottom navigation bar for the app
+* What I will do next week: Start working on US 01.04 - View, US 01.05 - Edit 
+* What’s stopping me from doing my work: My US depends on US 01.01.01, 01.02.01 and 01.03.01
 
 Aari Vinayagasothy
 * What I did this week: Implement the functionality to delete mood events
