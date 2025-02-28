@@ -135,7 +135,7 @@ Time: 6-7pm
 
 ## Scrum answers
 Raiyana Rahman
-* What I did this week: Working on the Splashscreen and established firebase database connection
+* What I did this week: Working on the Splashscreen, updated app logo and established firebase connection
 * What I will do next week: Start working on US 04.01.01 and US 02.04.01
 * What’s stopping me from doing my work: US 02.04.01 depend on Walton's and Dhruv's part
 
