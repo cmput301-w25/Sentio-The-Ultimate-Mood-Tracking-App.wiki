@@ -141,7 +141,7 @@ Raiyana Rahman
 
 Pragya Das
 * What I did this week: Desgigned the navigation panel for the app
-* What I will do next week: 
+* What I will do next week: Start working on US  01.04 - View, US  01.05 - Edit 
 * What’s stopping me from doing my work: N/A
 
 Aari Vinayagasothy
@@ -155,13 +155,13 @@ Dhruv Bhatt
 * What’s stopping me from doing my work: N/A
 
 Walton Colaco
-* What I did this week: Created UI screens for the map view, and its different filters, and worked on the backlog.
-* What I will do next week: Start working on the user stories for part 3.
+* What I did this week: Implemented UI for US US 01.01, US US 01.02, US US 01.03
+* What I will do next week: Start implementing the functionality for the above mentioned user stories
 * What’s stopping me from doing my work: N/A
 
 Ashbani Kaur
-* What I did this week: Created UI screens for mood following list, logout screen, filters for the mood following list, and worked on the backlog.
-* What I will do next week: Start working on the user stories for part 3.
+* What I did this week: 
+* What I will do next week: Start working on the 
 * What’s stopping me from doing my work: N/A
 
 
