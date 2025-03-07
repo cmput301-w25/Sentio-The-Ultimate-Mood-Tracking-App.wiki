@@ -164,5 +164,49 @@ Ashbani Kaur
 * What I will do next week: Start working on the 
 * What’s stopping me from doing my work: N/A
 
+# Meeting 5 ‐ March 6th ‐ 2025
+
+## Attendence
+Time: 6-7pm
+* [x] Pragya Das
+* [x] Raiyana Rahman
+* [x] Ashbani Kaur
+* [x] Walton Colaco
+* [x] Aari Vinayagasothy
+* [x] Dhruv Bhatt
+
+## Agenda
+1. Finish up with user stories, write tests for our assigned stories, discuss division for project part 4(check whether we should switch to a dedicated front-end and back-end), and complete the UML class diagram.
+
+## Scrum answers
+Raiyana Rahman
+* What I did this week:  Fixed the alignment of the navigation bar, added the splash screen, started working on mood history
+* What I will do next week: I will improve the UI and will work on mood history layout and functionality and complete javadocs and test code.
+* What’s stopping me from doing my work: N/A
+
+Pragya Das
+* What I did this week: Completed US 01.02.01, 01.04, 01.05 
+* What I will do next week: Will complete javadocs and test code by tomorrow, More US for part 4
+* What’s stopping me from doing my work: Currently mood events w/o images show a placeholder
+
+Aari Vinayagasothy
+* What I did this week: Completed User Story 02.01, 01.06
+* What I will do next week: Complete UML Class Diagram, Javadocs and Testing for my code.
+* What’s stopping me from doing my work: N/A
+
+Dhruv Bhatt
+* What I did this week:  Completed US 03.01, 07.01, Added JavaDoc Comments for Login/SignUp Fragment
+* What I will do next week: Write UI/Unit tests for Login/SignUp, Work on US 07.01.01
+* What’s stopping me from doing my work: N/A
+
+Walton Colaco
+* What I did this week: Completed my assigned user stories, and started working on the UML diagram.
+* What I will do next week: complete my test for part 3 by mar 7th, then start working on issues for part 4.
+* What’s stopping me from doing my work: N/A
+
+Ashbani Kaur
+* What I did this week: Worked on the photo upload feature and checking max size
+* What I will do next week: Pick up another user story from second half (not sure which)
+* What’s stopping me from doing my work: Nothing anymore, but Firebase Storage was an issue before
 
 
