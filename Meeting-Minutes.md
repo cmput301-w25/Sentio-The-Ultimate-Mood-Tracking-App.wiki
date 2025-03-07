@@ -160,9 +160,9 @@ Walton Colaco
 * What’s stopping me from doing my work: N/A
 
 Ashbani Kaur
-* What I did this week: 
-* What I will do next week: Start working on the 
-* What’s stopping me from doing my work: N/A
+* What I did this week: Implemented local photo upload feature to show thumbnail of photo selected
+* What I will do next week: Work on uploading photo to Firebase and linking with mood event
+* What’s stopping me from doing my work: Firebase photo store
 
 # Meeting 5 ‐ March 6th ‐ 2025
 
