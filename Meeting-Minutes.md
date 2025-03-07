@@ -203,7 +203,7 @@ Dhruv Bhatt
 * What’s stopping me from doing my work: N/A
 
 Walton Colaco
-* What I did this week: Completed my assigned user stories, and started working on the UML diagram.
+* What I did this week: Completed my assigned user stories(US 01.01.01), and started working on the UML diagram.
 * What I will do next week: complete my test for part 3 by mar 7th, then start working on issues for part 4.
 * What’s stopping me from doing my work: N/A
 
