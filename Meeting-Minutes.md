@@ -176,7 +176,10 @@ Time: 6-7pm
 * [x] Dhruv Bhatt
 
 ## Agenda
-1. Finish up with user stories, write tests for our assigned stories, discuss division for project part 4(check whether we should switch to a dedicated front-end and back-end), and complete the UML class diagram.
+1. Finish up with user stories, 
+2. Write tests for our assigned stories, 
+3. Discuss division for project part 4(check whether we should switch to a dedicated front-end and back-end)
+4. Complete the UML class diagram.
 
 ## Scrum answers
 Raiyana Rahman
