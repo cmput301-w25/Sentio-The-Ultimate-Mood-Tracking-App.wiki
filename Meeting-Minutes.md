@@ -254,7 +254,7 @@ Walton Colaco
 * What’s stopping me from doing my work: N/A
 
 Ashbani Kaur
-* What I did this week:
-* What I will do next week: 
-* What’s stopping me from doing my work: 
+* What I did this week: Work on the UI test and Javadocs for photo upload (US 02.02.01/US 02.03.01)
+* What I will do next week: Start on the new user stories for part 4
+* What’s stopping me from doing my work: N/A
 
