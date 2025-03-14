@@ -212,4 +212,49 @@ Ashbani Kaur
 * What I will do next week: Pick up another user story from second half (not sure which)
 * What’s stopping me from doing my work: Nothing anymore, but Firebase Storage was an issue before
 
+# Meeting 6 ‐ March 13th ‐ 2025
+
+## Attendence
+Time: 5:30-6:30pm
+* [x] Pragya Das
+* [x] Raiyana Rahman
+* [x] Ashbani Kaur
+* [x] Walton Colaco
+* [x] Aari Vinayagasothy
+* [x] Dhruv Bhatt
+
+## Agenda
+1. Finish up with user stories, 
+2. Discuss division of Updated user stories for Project part 4
+
+## Scrum answers
+Raiyana Rahman
+* What I did this week:  Finished pp3, Finished US 06.01.01 → Attach location to mood event
+* What I will do next week: Work on profile screen and comments section
+* What’s stopping me from doing my work: N/A
+
+Pragya Das
+* What I did this week: Completed US 04.02.01, US 04.03.01, US 04.04.01, US 03.02.01, US 03.03.01
+* What I will do next week:  Make changes according to TA feedback for pp3, testing, javadocs
+* What’s stopping me from doing my work: N/A
+
+Aari Vinayagasothy
+* What I did this week: Completed UML and testing for PP3
+* What I will do next week: Continue on with my assigned user stories for PP4
+* What’s stopping me from doing my work: N/A
+
+Dhruv Bhatt
+* What I did this week: Wrote UI/Unit tests for Login/SignUp, Worked on US 06.04.01 and US 06.03.01 
+* What I will do next week: Update and write tests for US 06.04.01 and US 06.03.01. Also start US 07.01.01.
+* What’s stopping me from doing my work: N/A
+
+Walton Colaco
+* What I did this week: Finished PP3 and submitted it.
+* What I will do next week:  Work on US for PP4
+* What’s stopping me from doing my work: N/A
+
+Ashbani Kaur
+* What I did this week:
+* What I will do next week: 
+* What’s stopping me from doing my work: 
 
