@@ -1,1 +1,2 @@
-[UML] https://app.diagrams.net/#G1Ry7YQwEfr6kskZc_4II04Oi-ORY39Xcc#%7B%22pageId%22%3A%22C5RBs43oDa-KdzZeNtuy%22%7D
+Due to size, UML Class Diagram is unclear. For better showing, view the diagram on draw.io or through draw.io, download the diagram as a png file.
+[UML](https://app.diagrams.net/#G1Ry7YQwEfr6kskZc_4II04Oi-ORY39Xcc#%7B%22pageId%22%3A%22C5RBs43oDa-KdzZeNtuy%22%7D) (open with draw.io)
