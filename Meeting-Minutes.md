@@ -258,3 +258,48 @@ Ashbani Kaur
 * What I will do next week: Start on the new user stories for part 4
 * What’s stopping me from doing my work: N/A
 
+# Meeting 7 ‐ March 20th ‐ 2025
+
+## Attendance
+Time: 5:30-6:00pm
+* [x] Pragya Das
+* [x] Raiyana Rahman
+* [x] Ashbani Kaur
+* [x] Walton Colaco
+* [x] Aari Vinayagasothy
+* [x] Dhruv Bhatt
+
+## Agenda
+1. Discuss wow factor ideas
+2. Decide on deadlines before part 4 deadline
+
+## Scrum answers
+Ashbani Kaur
+* What I did this week: Worked on US 05.04.01, 05.05.01, 05.06.01
+* What I will do next week: Finish up US 05.04.01, 05.05.01, 05.06.01 and integrate with other features, complete tests and Javadocs
+* What's stopping me from doing my work: N/A
+
+Raiyana Rehman
+* What I did this week: Improved UI of the app, Added animations to the app, resolved conflicts, worked on US.05.07.01 and US 01.07.01. 
+* What i will do next week: Finish US 01.07.01 → Post private/public Mood events,  US 05.07.01 → Comment on mood events, US 05.07.02 → View comments on mood events, finish implementing notifications using FCM, Add more code for tabs to fragment_map.xml
+* What's stopping me from doing my work: N/A
+
+Aari Vinayagasothy
+* What I did this week: Completed main functionality of US 05.01,01, 05.02.01, 05.02.02
+* What I will do next week: Complete testing for the above US and complete US 05.03.01
+* What’s stopping me from doing my work: N/A
+
+Walton Colaco
+* What I did this week: Started working on US 6.2.1
+* What i will do next week: Finish US 6.2.1, and 6.2.3, and start working on the wow factor 
+* What's stopping me from doing my work: N/A
+
+Pragya Das
+* What I did this week: Removed trigger,  added option to delete photo
+* What I will do next week: Remove geolocation from edit and not modify time, testing, javadocs, help with wow factor
+* What’s stopping me from doing my work: N/A
+
+Dhruv Bhatt
+* What I did this week: Worked on US 07.01.01
+* What i will do next week: Finish US 07.01.01, write test cases and javadocs.
+* What's stopping me from doing my work: N/A
