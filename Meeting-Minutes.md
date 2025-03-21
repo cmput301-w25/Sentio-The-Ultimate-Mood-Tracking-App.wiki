@@ -271,7 +271,7 @@ Time: 5:30-6:00pm
 
 ## Agenda
 1. Discuss wow factor ideas
-2. Decide on deadlines before part 4 deadline
+2. Decide on internal team deadlines before part 4 deadline
 
 ## Scrum answers
 Ashbani Kaur
