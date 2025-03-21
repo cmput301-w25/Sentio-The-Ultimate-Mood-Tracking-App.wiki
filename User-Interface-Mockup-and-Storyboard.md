@@ -1,6 +1,6 @@
 # Project
-[Figma Link for pp2](https://www.figma.com/design/PeSGjmo8NplNXtqlefxlHq/301-project-storyboard-and-mockup?node-id=0-1&t=MimgNU4biUyaJd4P-1)
-[Figma Link for pp3](
+[Figma Link for pp2](https://www.figma.com/design/PeSGjmo8NplNXtqlefxlHq/Storyboard--pp2?node-id=0-1&t=SvvkSk7CkhGJYujf-1)
+[Figma Link for pp3](https://www.figma.com/design/bi3iCORIhMCp0Y4YwynsR5/Storyboard-pp3?node-id=0-1&t=SlKohior4g6tIiXD-1)
 
 # Storyboard 
 Shows all transitions to screens and specifies actions for each transition.
@@ -9,6 +9,9 @@ Shows all transitions to screens and specifies actions for each transition.
 
 ### For pp2
 <img width="720" alt="storyboard" src="https://github.com/user-attachments/assets/1b1eafad-bd6c-4b34-b245-4294f63907ba" />
+
+### For pp3
+<img width="746" alt="Screenshot 2025-03-20 at 7 26 02 PM" src="https://github.com/user-attachments/assets/91509cb3-1fee-442a-9559-b46d725a8bc4" />
 
 
 # Mockup
