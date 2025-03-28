@@ -303,3 +303,50 @@ Dhruv Bhatt
 * What I did this week: Worked on US 07.01.01
 * What i will do next week: Finish US 07.01.01, write test cases and javadocs.
 * What's stopping me from doing my work: N/A
+
+# Meeting 8 ‐ March 27th ‐ 2025
+
+## Attendance
+Time: 5:30-6:00pm
+* [x] Pragya Das
+* [x] Raiyana Rahman
+* [x] Ashbani Kaur
+* [x] Walton Colaco
+* [x] Aari Vinayagasothy
+* [x] Dhruv Bhatt
+
+## Agenda
+1. Sprint plan to complete pp4
+2. Discuss about presentation
+
+## Scrum answers
+
+Pragya Das
+* What I did this week: Completed UI and Unit tests for my 5 US, javadocs, resolved some bugs and tests
+* What I will do next week: Figma and UML
+* What’s stopping me from doing my work: N/A
+
+Raiyana
+* What I did this week: Finished US 05.07.01 → Comment on mood events, US 05.07.02 → View comments on mood events, US 01.07.01 → Post private/public Mood event. Fixed small issues in the functionality of the app. Improved UI. Added tests for comments.
+* What I will do next week:  Finish the WOW factor, work on UML and storyboard.
+* What’s stopping me from doing my work: N/A
+
+Walton
+* What I did this week: Finished US 6.2 and 6.3
+* What I will do next week: work on WOW factor 
+* What’s stopping me from doing my work: N/A
+
+Dhruv
+* What I did this week: Completed US 6.4.1 and US 7.1.1
+* What I will do next week: Write tests for the user stories
+* What’s stopping me from doing my work: N/A
+
+Ashbani
+* What I did this week: Wrapped up US 05.03.01/05.04.01/05.05.01, finished UI tests for the same, updated photo upload UI test according to changes in part 4
+* What I will do next week: Finish Javadocs and update Figma
+* What’s stopping me from doing my work: N/A
+
+Aari
+* What I did this week: completed US 05.02.03 and fixed tests for PP3
+* What I will do next week: complete US tests and create model class
+* What’s stopping me from doing my work: N/A
