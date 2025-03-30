@@ -1,5 +1,5 @@
 Welcome to the project-ctrlaltelite wiki!
-* [User Interface Mockup and Storyboard](https://github.com/cmput301-w25/project-ctrlaltelite/wiki/User-Interface-Mockup-and-Storyboard)
+* [User Interface Mockup and Storyboard Sequence](https://github.com/cmput301-w25/project-ctrlaltelite/wiki/User-Interface-Mockup-and-Storyboard-Sequence)
 * [CRC Cards (Project Part 2)](https://github.com/cmput301-w25/project-ctrlaltelite/wiki/CRC-Cards)
 * [UML Class Diagram (For Project Part 3)](https://github.com/cmput301-w25/project-ctrlaltelite/wiki/UML-(as-of-February-9th,-2025))
 * [UML Class Diagram (For Project Part 4)](https://github.com/cmput301-w25/project-ctrlaltelite/wiki/UML-(as-of-March-28th,-2025))
