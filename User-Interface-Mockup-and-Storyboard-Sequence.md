@@ -1,3 +1,4 @@
+[UPDATED FOR PROJECT PART 4]
 # Project
 * [Figma Link for pp4](https://www.figma.com/design/i4ZQYkqHiNdAVBYpeQqSwl/Storyboard-pp4?node-id=0-1&t=N4mjPD4LmB1gpOQM-1)
 * [Figma Link for pp3](https://www.figma.com/design/bi3iCORIhMCp0Y4YwynsR5/Storyboard-pp3?node-id=0-1&t=SlKohior4g6tIiXD-1)
@@ -22,7 +23,7 @@ Shows all transitions to screens and specifies actions for each transition.
 # Mockup
 Layout of individual sections of screens.
 
-## For pp4 (UPDATED)
+## The primary UI screens for pp4 (UPDATED)
 ### Login/Signup and Logout/User Profile
 
 ### Searching for Users
