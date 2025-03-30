@@ -11,7 +11,7 @@ Shows all transitions to screens and specifies actions for each transition.
 * Purple - Actions to transition from one screen to another
 * Green - Additional features; WOW factor
 
-### For pp4 (UPDATED)
+### For pp4 
 
 ### For pp3
 <img width="746" alt="Screenshot 2025-03-20 at 7 26 02 PM" src="https://github.com/user-attachments/assets/91509cb3-1fee-442a-9559-b46d725a8bc4" />
@@ -23,7 +23,8 @@ Shows all transitions to screens and specifies actions for each transition.
 # Mockup
 Layout of individual sections of screens.
 
-## The primary UI screens for pp4 (UPDATED)
+## For pp4 
+
 ### Login/Signup and Logout/User Profile
 
 ### Searching for Users
