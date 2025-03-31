@@ -12,7 +12,7 @@ Shows all transitions to screens and specifies actions for each transition.
 * Green - Additional features; WOW factor
 
 ### For pp4 
-![image](https://github.com/user-attachments/assets/925fa251-65ed-4dc5-b2ab-3280c9d9af9d)
+<img width="710" alt="Screenshot 2025-03-31 at 4 29 55 PM" src="https://github.com/user-attachments/assets/4005ced1-0af6-4f73-9273-676205ab7674" />
 
 ### For pp3
 <img width="746" alt="Screenshot 2025-03-20 at 7 26 02 PM" src="https://github.com/user-attachments/assets/91509cb3-1fee-442a-9559-b46d725a8bc4" />
