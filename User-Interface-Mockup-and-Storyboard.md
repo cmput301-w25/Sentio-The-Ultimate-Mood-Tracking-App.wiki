@@ -45,6 +45,7 @@ Layout of individual sections of screens.
 <img width="1363" alt="Screenshot 2025-03-31 at 12 00 26 PM" src="https://github.com/user-attachments/assets/96e46752-2428-4f0a-bb64-c06fbce37e22" />
 
 ### Map View of Mood Events 
+![image](https://github.com/user-attachments/assets/3e84e383-5f7b-473b-aaec-32ff7ff65d07)
 
 ### Sending/Accepting Mood Event Follow Request
 <img width="1331" alt="Screenshot 2025-03-31 at 12 02 07 PM" src="https://github.com/user-attachments/assets/8edb60f7-1186-4bda-989c-fa6669f357fe" />
