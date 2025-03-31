@@ -1,1 +1,0 @@
-!https://github.com/cmput301-w25/project-ctrlaltelite/wiki/UML-(as-of-March-31st,-2025)
